@@ -1,0 +1,4 @@
+# Faker is pinned exactly: another version generates different CSV files.
+Faker==40.1.2
+psycopg[binary]==3.3.2
+typing_extensions==4.16.0

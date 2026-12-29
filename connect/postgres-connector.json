@@ -1,0 +1,35 @@
+{
+  "name": "bank-postgres",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "tasks.max": "1",
+
+    "database.hostname": "postgres",
+    "database.port": "5432",
+    "database.user": "${env:POSTGRES_USER}",
+    "database.password": "${env:POSTGRES_PASSWORD}",
+    "database.dbname": "${env:POSTGRES_DB}",
+
+    "plugin.name": "pgoutput",
+    "slot.name": "debezium_bank",
+    "publication.name": "debezium_bank",
+    "publication.autocreate.mode": "filtered",
+    "table.include.list": "public.customers,public.accounts,public.transactions",
+    "snapshot.mode": "initial",
+
+    "topic.prefix": "bank",
+    "topic.creation.default.partitions": "1",
+    "topic.creation.default.replication.factor": "1",
+    "topic.creation.default.cleanup.policy": "delete",
+    "topic.creation.default.retention.ms": "-1",
+
+    "key.converter": "io.confluent.connect.avro.AvroConverter",
+    "key.converter.schema.registry.url": "http://schema-registry:8081",
+    "value.converter": "io.confluent.connect.avro.AvroConverter",
+    "value.converter.schema.registry.url": "http://schema-registry:8081",
+
+    "decimal.handling.mode": "precise",
+    "time.precision.mode": "adaptive_time_microseconds",
+    "tombstones.on.delete": "false"
+  }
+}

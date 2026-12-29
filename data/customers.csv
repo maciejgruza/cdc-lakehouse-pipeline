@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,city,segment,created_at
+1,Kamil,Kluczek,Koło,retail,2022-02-08 20:28:06
+2,Jacek,Dreszer,Suwałki,retail,2023-01-16 10:13:48
+3,Sebastian,Knych,Dąbrowa Górnicza,retail,2022-06-09 05:17:49
+4,Inga,Rej,Luboń,retail,2024-04-27 04:44:17
+5,Kaja,Tworzydło,Bydgoszcz,retail,2023-10-18 10:23:08
+6,Tomasz,Kowaluk,Pabianice,retail,2022-05-26 13:12:42
+7,Dorota,Steciuk,Szczecin,retail,2024-02-25 01:00:38
+8,Melania,Straszak,Jawor,retail,2024-05-21 20:43:57
+9,Inga,Giedrojć,Siemianowice Śląskie,retail,2024-10-06 13:26:52
+10,Adrianna,Kołata,Tczew,retail,2023-10-14 16:49:57
+11,Jan,Gemza,Słupsk,retail,2024-07-04 09:25:01
+12,Kaja,Kiliszek,Tczew,retail,2022-01-11 02:17:28
+13,Marcin,Wacławczyk,Zambrów,premium,2022-09-06 00:31:50
+14,Natan,Noszczyk,Ruda Śląska,retail,2023-06-13 13:27:31
+15,Fryderyk,Rzucidło,Tarnobrzeg,retail,2022-12-01 11:28:43
+16,Mieszko,Halik,Łomża,business,2023-06-07 21:09:15
+17,Aleksander,Lelonek,Knurów,retail,2023-08-14 04:42:59
+18,Julita,Tomaszczyk,Dębica,retail,2023-06-19 07:35:55
+19,Maksymilian,Skałka,Pruszków,retail,2022-03-09 11:56:59
+20,Olgierd,Roś,Mysłowice,retail,2024-04-13 00:01:56
+21,Krzysztof,Szwaja,Żagań,retail,2023-08-12 00:47:04
+22,Olaf,Pindral,Ełk,retail,2023-04-01 10:28:42
+23,Maksymilian,Nesterowicz,Pabianice,premium,2024-08-18 20:05:15
+24,Oskar,Cukier,Tczew,premium,2023-07-16 18:43:51
+25,Agnieszka,Wyrwich,Radomsko,retail,2024-12-30 12:20:31
+26,Miłosz,Kycia,Skierniewice,retail,2024-10-24 05:41:00
+27,Nikodem,Mydlak,Żory,retail,2023-03-26 13:09:54
+28,Wojciech,Zera,Kłodzko,business,2022-12-28 15:04:23
+29,Alan,Kręgiel,Kościerzyna,premium,2023-08-14 12:07:58
+30,Andrzej,Gierak,Malbork,retail,2024-09-14 12:02:01
+31,Fryderyk,Kalisiak,Marki,premium,2022-09-10 16:11:03
+32,Dagmara,Muskała,Wągrowiec,retail,2022-11-22 10:59:17
+33,Arkadiusz,Jakóbiak,Płońsk,retail,2024-12-26 05:45:27
+34,Adam,Guźniczak,Lublin,business,2024-10-03 16:30:37
+35,Jędrzej,Kurp,Żory,retail,2024-09-13 09:42:23
+36,Wiktor,Hajdukiewicz,Mława,retail,2023-01-16 07:12:46
+37,Jędrzej,Fydrych,Wyszków,retail,2023-08-13 11:07:27
+38,Sonia,Wołkowicz,Nowy Dwór Mazowiecki,retail,2024-09-21 04:55:13
+39,Róża,Betka,Łomża,retail,2022-12-08 03:50:49
+40,Sebastian,Paw,Piastów,retail,2022-03-28 21:31:04
+41,Melania,Cudzich,Łomża,retail,2022-02-19 20:47:01
+42,Janina,Skotarek,Śrem,premium,2023-09-16 04:30:26
+43,Blanka,Mikita,Siemianowice Śląskie,retail,2022-11-24 18:00:37
+44,Sebastian,Karmelita,Brzeg,premium,2024-05-31 02:00:17
+45,Tomasz,Nieścioruk,Częstochowa,premium,2023-05-04 20:02:30
+46,Kamil,Furgała,Gorlice,retail,2024-02-15 12:41:25
+47,Damian,Jenek,Pszczyna,retail,2024-09-25 15:15:17
+48,Kaja,Wlazły,Kielce,retail,2023-02-16 11:26:54
+49,Ernest,Szemraj,Giżycko,retail,2024-05-22 01:19:15
+50,Roksana,Bytner,Przemyśl,retail,2024-06-27 02:56:43
+51,Bianka,Siewert,Łódź,retail,2024-06-25 11:41:03
+52,Oliwier,Delikat,Iława,retail,2022-12-07 16:52:13
+53,Cezary,Sporysz,Nowy Dwór Mazowiecki,business,2022-08-03 21:22:52
+54,Cyprian,Duczmal,Pruszków,retail,2022-05-22 05:20:54
+55,Justyna,Tylka,Sanok,premium,2022-06-20 08:00:57
+56,Jakub,Stefankiewicz,Kościan,retail,2022-09-06 12:33:40
+57,Błażej,Gustaw,Zambrów,premium,2023-10-18 19:15:51
+58,Kajetan,Jędraszczyk,Gorzów Wielkopolski,retail,2023-08-21 17:09:54
+59,Radosław,Skocz,Marki,retail,2023-12-29 02:09:52
+60,Dorota,Ziarek,Piła,retail,2024-05-09 09:45:22
+61,Marcin,Pyziak,Zambrów,premium,2022-01-18 20:02:36
+62,Miłosz,Ziemak,Środa Wielkopolska,retail,2022-06-27 22:47:54
+63,Liwia,Dzienis,Grodzisk Mazowiecki,retail,2024-04-14 03:42:17
+64,Kazimierz,Wołoszyk,Poznań,premium,2024-09-22 16:47:16
+65,Kamil,Sip,Zgierz,retail,2023-04-01 22:28:40
+66,Tadeusz,Drygas,Zamość,retail,2023-12-06 20:02:45
+67,Nicole,Fiołek,Olsztyn,retail,2023-02-14 03:51:19
+68,Ada,Stoltmann,Gliwice,business,2022-10-05 12:37:29
+69,Ewelina,Szajner,Zielona Góra,retail,2022-06-15 07:16:58
+70,Hubert,Dawidek,Chrzanów,premium,2023-04-09 14:49:41
+71,Krystyna,Pastuszko,Łomża,premium,2024-02-28 15:02:38
+72,Liwia,Kretowicz,Krotoszyn,retail,2022-08-26 10:15:39
+73,Kaja,Leszkiewicz,Czeladź,retail,2022-09-08 22:59:04
+74,Ksawery,Grzywnowicz,Piekary Śląskie,retail,2024-04-03 21:01:04
+75,Blanka,Pachnik,Zakopane,premium,2024-07-19 10:16:21
+76,Mariusz,Liedtke,Czechowice-Dziedzice,retail,2022-01-31 06:08:44
+77,Aniela,Łapacz,Leszno,retail,2023-07-18 20:54:13
+78,Artur,Korbel,Wejherowo,premium,2023-04-23 16:57:27
+79,Michał,Szczypiór,Zgorzelec,retail,2023-01-10 04:20:37
+80,Olaf,Pawełkiewicz,Siemianowice Śląskie,premium,2022-05-03 08:16:32
+81,Jan,Matyka,Lubliniec,retail,2024-01-25 23:02:15
+82,Stanisław,Kosela,Gliwice,premium,2024-04-07 12:43:31
+83,Filip,Magryta,Starachowice,premium,2022-07-19 10:46:50
+84,Wojciech,Chylak,Chełm,retail,2024-05-04 02:09:49
+85,Konstanty,Łachut,Wołomin,retail,2024-03-30 17:06:16
+86,Bruno,Brojek,Włocławek,premium,2023-10-20 07:43:32
+87,Anita,Wyskiel,Chrzanów,business,2024-04-17 18:24:55
+88,Andrzej,Chłąd,Chrzanów,premium,2024-12-07 16:07:46
+89,Kalina,Kidoń,Rybnik,retail,2023-04-30 05:37:32
+90,Patryk,Krzyśków,Nowa Sól,retail,2024-11-09 10:18:17
+91,Maks,Sypek,Świnoujście,retail,2023-11-12 13:33:17
+92,Roksana,Sobuś,Kościerzyna,premium,2023-12-03 08:37:24
+93,Mikołaj,Plizga,Wyszków,retail,2022-12-16 01:19:26
+94,Oskar,Juśkiewicz,Zduńska Wola,retail,2022-02-02 16:12:50
+95,Natan,Myrcha,Gorzów Wielkopolski,retail,2022-12-24 11:17:56
+96,Witold,Chomik,Inowrocław,retail,2022-01-12 04:05:38
+97,Julita,Zagozda,Chorzów,retail,2024-09-07 09:13:25
+98,Kaja,Frycz,Tczew,retail,2022-04-15 16:51:58
+99,Marcelina,Synak,Zabrze,premium,2023-05-29 07:16:01
+100,Sara,Słoka,Żywiec,retail,2023-01-05 17:27:21
