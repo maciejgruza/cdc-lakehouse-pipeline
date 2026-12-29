@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .venv/
+
+# Course materials, not part of the project
+docs/

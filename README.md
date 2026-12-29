@@ -67,7 +67,7 @@ The platform was developed and tested on Linux x86-64.
 ## Deploy from scratch
 
 ```bash
-git clone <repository-url> cdc-lakehouse-pipeline
+git clone https://github.com/MackoSniper/cdc-lakehouse-pipeline
 cd cdc-lakehouse-pipeline
 cp .env.example .env          # optional: the defaults work without it
 docker compose up -d --build
